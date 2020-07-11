@@ -1,2 +1,2 @@
-Welcome to the Integration-of-externally-computed-DATA-for-visualization-and-analysis-on-structure of the Hackhaton 2020!
+Integration of externally computed DATA for visualization on structure and data analysis in a structural context
 
